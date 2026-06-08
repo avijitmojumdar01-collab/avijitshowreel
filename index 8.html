@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avijit Mojumdar | 3D Artist Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero-content h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.hero-content span{
+    color:#38bdf8;
+}
+
+.hero-content p{
+    max-width:700px;
+    margin:20px auto;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 30px;
+    background:#38bdf8;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* Sections */
+
+section{
+    padding:80px 0;
+}
+
+.title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+/* About */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text{
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+/* Skills */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+.skill h3{
+    color:#38bdf8;
+}
+
+/* Experience */
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+}
+
+.card h3{
+    color:#38bdf8;
+}
+
+.card p{
+    color:#cbd5e1;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.8rem;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="hero-content">
+<h1>Avijit <span>Mojumdar</span></h1>
+<h2>3D Modeling & Texture Artist</h2>
+
+<p>
+Passionate 3D Artist and Graphic Designer with expertise in Hard Surface Modeling,
+Texturing and Digital Content Creation. Experienced in Maya, Blender,
+Substance Painter, Photoshop and ZBrush.
+</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section>
+<div class="container">
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<div>
+<img src="https://images.unsplash.com/photo-1561736778-92e52a7769ef?w=800"
+alt="3D Artist">
+</div>
+
+<div class="about-text">
+<p>
+Hello! I'm Avijit Mojumdar, a self-taught 3D Artist specializing in
+hard-surface modeling and texture creation.
+</p>
+
+<br>
+
+<p>
+My passion for digital multimedia started through gaming and evolved
+into professional 3D art. I continuously improve my workflow,
+learn new techniques, and create high-quality visual assets.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section>
+<div class="container">
+
+<h2 class="title">Software Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">
+<h3>Autodesk Maya</h3>
+</div>
+
+<div class="skill">
+<h3>Blender</h3>
+</div>
+
+<div class="skill">
+<h3>Substance Painter</h3>
+</div>
+
+<div class="skill">
+<h3>Photoshop</h3>
+</div>
+
+<div class="skill">
+<h3>ZBrush</h3>
+</div>
+
+<div class="skill">
+<h3>Marmoset Toolbag</h3>
+</div>
+
+<div class="skill">
+<h3>Premiere Pro</h3>
+</div>
+
+<div class="skill">
+<h3>Canva AI</h3>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section>
+<div class="container">
+
+<h2 class="title">Work Experience</h2>
+
+<div class="timeline">
+
+<div class="card">
+<h3>Junior 3D Artist</h3>
+<p>Glimmora International</p>
+<p>March 2026 - Present</p>
+</div>
+
+<div class="card">
+<h3>Junior 3D Artist</h3>
+<p>Render Bazaar</p>
+<p>June 2025 - October 2025</p>
+</div>
+
+<div class="card">
+<h3>Freelance 3D Artist</h3>
+<p>2025 - Present</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section>
+<div class="container">
+
+<h2 class="title">Education</h2>
+
+<div class="timeline">
+
+<div class="card">
+<h3>Surendranath Group of College</h3>
+</div>
+
+<div class="card">
+<h3>Melia Raicharan Vidyapith</h3>
+</div>
+
+<div class="card">
+<h3>Chamapahati Nilmonikar Vidyalaya</h3>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container contact">
+
+<h2 class="title">Contact</h2>
+
+<p>📞 9064684516</p>
+<p>📧 avijitmojumdar01@gmail.com</p>
+<p>📍 South 24 Parganas, West Bengal</p>
+
+<p>
+ArtStation:
+<a href="https://www.artstation.com/avijitmojumdar2" target="_blank" style="color:#38bdf8;">
+View Portfolio
+</a>
+</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/avijit-mojumdar-aa1801280/" target="_blank" style="color:#38bdf8;">
+Connect
+</a>
+</p>
+
+</div>
+</section>
+
+<div class="footer">
+© 2026 Avijit Mojumdar | 3D Artist Portfolio
+</div>
+
+</body>
+</html>
